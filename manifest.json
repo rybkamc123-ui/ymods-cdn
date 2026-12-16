@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 29,
+  "CatalogVersion": 30,
   "SupportedVersions": ["26.2", "26.1.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -371,6 +371,27 @@
         "1.21.11": {
           "FileName": "Neptune-Recode-1.21.11.jar",
           "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/neptune/1.21.11/Neptune-Recode-1.21.11.jar",
+          "Version": "1.21.11"
+        }
+      }
+    },
+    {
+      "Id": "nursultan",
+      "Name": "Nursultan Client",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/nursultan.png",
+      "AccentColor": "#93C5FD",
+      "DefaultMcVersion": "1.21.11",
+      "Description": "Nursultan Client pod Minecraft Fabric 1.21.11 (wbudowane Fabric API).",
+      "RequiresFabricApi": false,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "Versions": ["1.21.11"],
+      "Files": {
+        "1.21.11": {
+          "FileName": "Nursultan-Fabric-1.21.11.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/nursultan/1.21.11/Nursultan-Fabric-1.21.11.jar",
           "Version": "1.21.11"
         }
       }
