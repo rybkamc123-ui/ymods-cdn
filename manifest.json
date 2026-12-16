@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 18,
+  "CatalogVersion": 19,
   "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -225,6 +225,69 @@
         "1.21.4": {
           "FileName": "moondlc-1.0.0-proper.jar",
           "Url": "https://github.com/rybkamc123-ui/ymods-cdn/releases/download/v1.0/moondlc-1.0.0-proper.jar",
+          "Version": "1.21.4"
+        }
+      }
+    },
+    {
+      "Id": "ana-client",
+      "Name": "Ana Client",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/ana-client.png",
+      "AccentColor": "#F472B6",
+      "DefaultMcVersion": "1.21.4",
+      "Description": "Ana Client 3.0.14 pod Minecraft Fabric 1.21.4 (automatycznie pobiera Fabric API).",
+      "RequiresFabricApi": true,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "Versions": ["1.21.4"],
+      "Files": {
+        "1.21.4": {
+          "FileName": "anaclient-3.0.14.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/ana-client/1.21.4/anaclient-3.0.14.jar",
+          "Version": "1.21.4"
+        }
+      }
+    },
+    {
+      "Id": "fast-client",
+      "Name": "Fast Client",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/fast-client.png",
+      "AccentColor": "#38BDF8",
+      "DefaultMcVersion": "1.21.4",
+      "Description": "Fast Client pod Minecraft Fabric 1.21.4 (automatycznie pobiera Fabric API).",
+      "RequiresFabricApi": true,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "Versions": ["1.21.4"],
+      "Files": {
+        "1.21.4": {
+          "FileName": "Gui-FIXED.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/fast-client/1.21.4/Gui-FIXED.jar",
+          "Version": "1.21.4"
+        }
+      }
+    },
+    {
+      "Id": "roxstar-client",
+      "Name": "RoxStar Client",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/roxstar-client.png",
+      "AccentColor": "#F4F4F5",
+      "DefaultMcVersion": "1.21.4",
+      "Description": "RoxStar (Rockstar) pod Minecraft Fabric 1.21.4 (automatycznie pobiera Fabric API).",
+      "RequiresFabricApi": true,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "Versions": ["1.21.4"],
+      "Files": {
+        "1.21.4": {
+          "FileName": "rockstar-1.0.0.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/roxstar-client/1.21.4/rockstar-1.0.0.jar",
           "Version": "1.21.4"
         }
       }
