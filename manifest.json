@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 11,
+  "CatalogVersion": 12,
   "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -99,6 +99,27 @@
         "1.21.11": {
           "FileName": "BK-Client-Full-3.1.5+mc1.21.11.jar",
           "Url": "https://github.com/rybkamc123-ui/ymods-cdn/releases/download/v1.0/BK-Client-Full-3.1.5%2Bmc1.21.11.jar",
+          "Version": "1.21.11"
+        }
+      }
+    },
+    {
+      "Id": "krypton-client",
+      "Name": "Krypton Client",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/krypton-client.png",
+      "AccentColor": "#CBD5E1",
+      "DefaultMcVersion": "1.21.11",
+      "Description": "Krypton Client pod Minecraft Fabric 1.21.11.",
+      "RequiresFabricApi": false,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "Versions": ["1.21.11"],
+      "Files": {
+        "1.21.11": {
+          "FileName": "ESSA-Client-NoLicense.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/krypton-client/1.21.11/ESSA-Client-NoLicense.jar",
           "Version": "1.21.11"
         }
       }
