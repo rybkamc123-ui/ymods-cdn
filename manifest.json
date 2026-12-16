@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 12,
+  "CatalogVersion": 13,
   "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -121,6 +121,27 @@
           "FileName": "ESSA-Client-NoLicense.jar",
           "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/krypton-client/1.21.11/ESSA-Client-NoLicense.jar",
           "Version": "1.21.11"
+        }
+      }
+    },
+    {
+      "Id": "wicia-client",
+      "Name": "Wicia Client",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/wicia-client.png",
+      "AccentColor": "#FACC15",
+      "DefaultMcVersion": "1.21.4",
+      "Description": "Wicia Client pod Minecraft Fabric 1.21.4.",
+      "RequiresFabricApi": true,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "Versions": ["1.21.4"],
+      "Files": {
+        "1.21.4": {
+          "FileName": "WiciaClient-build.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/wicia-client/1.21.4/WiciaClient-build.jar",
+          "Version": "1.21.4"
         }
       }
     },
