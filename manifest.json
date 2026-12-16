@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 17,
+  "CatalogVersion": 18,
   "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -24,7 +24,7 @@
       "Name": "RWD Client",
       "Author": "YMods",
       "Category": "Client",
-      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/rwd-client.png",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/rwd-client.png?v=2",
       "AccentColor": "#7C6BFF",
       "DefaultMcVersion": "1.21.11",
       "Description": "Klient RWD pod Minecraft Fabric 1.21.11.",
