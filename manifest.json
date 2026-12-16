@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 16,
+  "CatalogVersion": 17,
   "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -171,7 +171,7 @@
       "Name": "Astra Client",
       "Author": "YMods",
       "Category": "Client",
-      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/astra-client.png",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/astra-client.png?v=2",
       "AccentColor": "#A855F7",
       "DefaultMcVersion": "1.21.4",
       "Description": "Astra Client pod Minecraft Fabric 1.21.4 (automatycznie pobiera Fabric API).",
@@ -192,7 +192,7 @@
       "Name": "Donetsk Client",
       "Author": "YMods",
       "Category": "Client",
-      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/donetsk-client.png",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/donetsk-client.png?v=2",
       "AccentColor": "#E2E8F0",
       "DefaultMcVersion": "1.21.4",
       "Description": "Donetsk Client pod Minecraft Fabric 1.21.4 (automatycznie pobiera Fabric API).",
