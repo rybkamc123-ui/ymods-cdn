@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 21,
+  "CatalogVersion": 22,
   "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -20,6 +20,18 @@
       "1.21.4": {
         "FileName": "satin-3.0.0-alpha.1.jar",
         "Url": "https://cdn.modrinth.com/data/fRbqPLg4/versions/jsW24MK2/satin-3.0.0-alpha.1.jar"
+      }
+    },
+    "meteor-client": {
+      "1.21.11": {
+        "FileName": "meteor-client-1.21.11.jar",
+        "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/apis/meteor-client/1.21.11/meteor-client-1.21.11.jar"
+      }
+    },
+    "exploitpreventer": {
+      "1.21.11": {
+        "FileName": "ExploitPreventer-1.2.0+1.21.11.jar",
+        "Url": "https://cdn.modrinth.com/data/VdINCTcD/versions/HahSHifq/ExploitPreventer-1.2.0%2B1.21.11.jar"
       }
     },
     "soul-api": {}
@@ -296,6 +308,29 @@
           "FileName": "rockstar-1.0.0.jar",
           "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/roxstar-client/1.21.4/rockstar-1.0.0.jar",
           "Version": "1.21.4"
+        }
+      }
+    },
+    {
+      "Id": "larp-client",
+      "Name": "Larp Client",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/larp-client.png",
+      "AccentColor": "#EF4444",
+      "DefaultMcVersion": "1.21.11",
+      "Description": "Larp Client v9 pod Minecraft Fabric 1.21.11 (automatycznie pobiera Fabric API + Meteor Client + ExploitPreventer).",
+      "RequiresFabricApi": true,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "RequiresMeteor": true,
+      "RequiresExploitPreventer": true,
+      "Versions": ["1.21.11"],
+      "Files": {
+        "1.21.11": {
+          "FileName": "larp-v9-9.0.0.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/larp-client/1.21.11/larp-v9-9.0.0.jar",
+          "Version": "1.21.11"
         }
       }
     }
