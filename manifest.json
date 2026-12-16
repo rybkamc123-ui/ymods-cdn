@@ -1,7 +1,7 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 23,
-  "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
+  "CatalogVersion": 24,
+  "SupportedVersions": ["26.2", "26.1.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
       "1.21.11": { "FileName": "fabric-api-1.21.11.jar", "Url": "" },
@@ -352,6 +352,27 @@
           "FileName": "veltragoss-1.21.4.jar",
           "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/veltragoss/1.21.4/veltragoss-1.21.4.jar",
           "Version": "1.21.4"
+        }
+      }
+    },
+    {
+      "Id": "ventura",
+      "Name": "Ventura",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/ventura.png",
+      "AccentColor": "#A855F7",
+      "DefaultMcVersion": "26.1.2",
+      "Description": "Ventura 2.1 pod Minecraft 26.1.2 (Fabric 0.20.1, Java 25).",
+      "RequiresFabricApi": false,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "Versions": ["26.1.2"],
+      "Files": {
+        "26.1.2": {
+          "FileName": "Ventura-2.1.jar",
+          "Url": "https://github.com/rybkamc123-ui/ymods-cdn/releases/download/v1.0/Ventura-2.1.jar",
+          "Version": "26.1.2"
         }
       }
     }
