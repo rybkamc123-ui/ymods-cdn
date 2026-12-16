@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 25,
+  "CatalogVersion": 26,
   "SupportedVersions": ["26.2", "26.1.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -241,8 +241,8 @@
       "Versions": ["1.21.4"],
       "Files": {
         "1.21.4": {
-          "FileName": "moondlc-1.0.0-proper.jar",
-          "Url": "https://github.com/rybkamc123-ui/ymods-cdn/releases/download/v1.0/moondlc-1.0.0-proper.jar",
+          "FileName": "moondlc-1.0.0.jar",
+          "Url": "https://github.com/rybkamc123-ui/ymods-cdn/releases/download/v1.0/moondlc-1.0.0.jar",
           "Version": "1.21.4"
         }
       }
