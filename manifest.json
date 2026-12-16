@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 24,
+  "CatalogVersion": 25,
   "SupportedVersions": ["26.2", "26.1.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -319,17 +319,17 @@
       "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/larp-client.png",
       "AccentColor": "#EF4444",
       "DefaultMcVersion": "1.21.11",
-      "Description": "Larp Client v9 pod Minecraft Fabric 1.21.11 (automatycznie pobiera Fabric API + Meteor Client + ExploitPreventer).",
+      "Description": "Larp Client 2.2.6 pod Minecraft Fabric 1.21.11 (automatycznie pobiera Fabric API).",
       "RequiresFabricApi": true,
       "RequiresSoulApi": false,
       "RequiresKotlin": false,
-      "RequiresMeteor": true,
-      "RequiresExploitPreventer": true,
+      "RequiresMeteor": false,
+      "RequiresExploitPreventer": false,
       "Versions": ["1.21.11"],
       "Files": {
         "1.21.11": {
-          "FileName": "larp-v9-9.0.0.jar",
-          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/larp-client/1.21.11/larp-v9-9.0.0.jar",
+          "FileName": "larp-client-2.2.6.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/larp-client/1.21.11/larp-client-2.2.6.jar",
           "Version": "1.21.11"
         }
       }
