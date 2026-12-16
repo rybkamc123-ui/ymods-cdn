@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 13,
+  "CatalogVersion": 14,
   "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -163,6 +163,27 @@
           "FileName": "grim-client-5.0.jar",
           "Url": "https://github.com/rybkamc123-ui/ymods-cdn/releases/download/v1.0/grim-client-5.0.jar",
           "Version": "26.2"
+        }
+      }
+    },
+    {
+      "Id": "astra-client",
+      "Name": "Astra Client",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/astra-client.png",
+      "AccentColor": "#A855F7",
+      "DefaultMcVersion": "1.21.4",
+      "Description": "Astra Client pod Minecraft Fabric 1.21.4 (automatycznie pobiera Fabric API).",
+      "RequiresFabricApi": true,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "Versions": ["1.21.4"],
+      "Files": {
+        "1.21.4": {
+          "FileName": "AstraClient-1.21.4.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/astra-client/1.21.4/AstraClient-1.21.4.jar",
+          "Version": "1.21.4"
         }
       }
     }
