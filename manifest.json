@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 28,
+  "CatalogVersion": 29,
   "SupportedVersions": ["26.2", "26.1.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -351,6 +351,27 @@
           "FileName": "ventura-2.1.3.jar",
           "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/ventura/26.1.2/ventura-2.1.3.jar",
           "Version": "26.1.2"
+        }
+      }
+    },
+    {
+      "Id": "neptune",
+      "Name": "Neptune",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/neptune.png",
+      "AccentColor": "#8B5CF6",
+      "DefaultMcVersion": "1.21.11",
+      "Description": "Neptune Recode pod Minecraft Fabric 1.21.11 (automatycznie pobiera Fabric API).",
+      "RequiresFabricApi": true,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "Versions": ["1.21.11"],
+      "Files": {
+        "1.21.11": {
+          "FileName": "Neptune-Recode-1.21.11.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/neptune/1.21.11/Neptune-Recode-1.21.11.jar",
+          "Version": "1.21.11"
         }
       }
     }
