@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 5,
+  "CatalogVersion": 6,
   "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -9,6 +9,9 @@
       "1.21.1": { "FileName": "fabric-api-1.21.1.jar", "Url": "" },
       "1.20.4": { "FileName": "fabric-api-1.20.4.jar", "Url": "" },
       "1.20.1": { "FileName": "fabric-api-1.20.1.jar", "Url": "" }
+    },
+    "fabric-language-kotlin": {
+      "1.21.11": { "FileName": "fabric-language-kotlin-1.21.11.jar", "Url": "" }
     },
     "soul-api": {}
   },
@@ -24,11 +27,33 @@
       "Description": "Klient RWD pod Minecraft Fabric 1.21.11.",
       "RequiresFabricApi": true,
       "RequiresSoulApi": false,
+      "RequiresKotlin": false,
       "Versions": ["1.21.11"],
       "Files": {
         "1.21.11": {
           "FileName": "RWD-Client-1.21.11.jar",
           "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/rwd-client/1.21.11/RWD-Client-1.21.11.jar",
+          "Version": "1.21.11"
+        }
+      }
+    },
+    {
+      "Id": "catlean",
+      "Name": "CatLean",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/catlean.png",
+      "AccentColor": "#EC4899",
+      "DefaultMcVersion": "1.21.11",
+      "Description": "CatLean pod Minecraft Fabric 1.21.11 (automatycznie pobiera Fabric API + Fabric Kotlin).",
+      "RequiresFabricApi": true,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": true,
+      "Versions": ["1.21.11"],
+      "Files": {
+        "1.21.11": {
+          "FileName": "catlean_1.21.11.jar",
+          "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/catlean/1.21.11/catlean_1.21.11.jar",
           "Version": "1.21.11"
         }
       }
@@ -44,6 +69,7 @@
       "Description": "Grim Client pod Minecraft 26.2 (Fabric 0.20.1, Java 25).",
       "RequiresFabricApi": false,
       "RequiresSoulApi": false,
+      "RequiresKotlin": false,
       "Versions": ["26.2"],
       "Files": {
         "26.2": {
