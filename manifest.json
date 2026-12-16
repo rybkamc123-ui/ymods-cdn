@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 3,
+  "CatalogVersion": 4,
   "SupportedVersions": ["1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -38,7 +38,7 @@
       "Name": "Grim Client",
       "Author": "YMods",
       "Category": "Client",
-      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/grim-client.jpg",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/grim-client.png",
       "AccentColor": "#EF4444",
       "DefaultMcVersion": "1.21.11",
       "Description": "Grim Client pod Minecraft 1.21.11 (Fabric 0.20.1).",
