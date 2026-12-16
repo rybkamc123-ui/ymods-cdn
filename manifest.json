@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 15,
+  "CatalogVersion": 16,
   "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -204,6 +204,27 @@
         "1.21.4": {
           "FileName": "donetsk-testing-77.jar",
           "Url": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/mods/donetsk-client/1.21.4/donetsk-testing-77.jar",
+          "Version": "1.21.4"
+        }
+      }
+    },
+    {
+      "Id": "moon-dlc",
+      "Name": "Moon DLC",
+      "Author": "YMods",
+      "Category": "Client",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/moon-dlc.png",
+      "AccentColor": "#F8FAFC",
+      "DefaultMcVersion": "1.21.4",
+      "Description": "MoonDLC pod Minecraft Fabric 1.21.4 (automatycznie pobiera Fabric API).",
+      "RequiresFabricApi": true,
+      "RequiresSoulApi": false,
+      "RequiresKotlin": false,
+      "Versions": ["1.21.4"],
+      "Files": {
+        "1.21.4": {
+          "FileName": "moondlc-1.0.0-proper.jar",
+          "Url": "https://github.com/rybkamc123-ui/ymods-cdn/releases/download/v1.0/moondlc-1.0.0-proper.jar",
           "Version": "1.21.4"
         }
       }
