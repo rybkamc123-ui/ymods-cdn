@@ -1,6 +1,6 @@
 {
   "LoaderVersion": "3.0",
-  "CatalogVersion": 19,
+  "CatalogVersion": 20,
   "SupportedVersions": ["26.2", "1.21.11", "1.21.4", "1.21.1", "1.20.4", "1.20.1"],
   "Apis": {
     "fabric-api": {
@@ -234,7 +234,7 @@
       "Name": "Ana Client",
       "Author": "YMods",
       "Category": "Client",
-      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/ana-client.png",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/ana-client.png?v=2",
       "AccentColor": "#F472B6",
       "DefaultMcVersion": "1.21.4",
       "Description": "Ana Client 3.0.14 pod Minecraft Fabric 1.21.4 (automatycznie pobiera Fabric API).",
@@ -255,7 +255,7 @@
       "Name": "Fast Client",
       "Author": "YMods",
       "Category": "Client",
-      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/fast-client.png",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/fast-client.png?v=2",
       "AccentColor": "#38BDF8",
       "DefaultMcVersion": "1.21.4",
       "Description": "Fast Client pod Minecraft Fabric 1.21.4 (automatycznie pobiera Fabric API).",
@@ -273,10 +273,10 @@
     },
     {
       "Id": "roxstar-client",
-      "Name": "RoxStar Client",
+      "Name": "RockStar",
       "Author": "YMods",
       "Category": "Client",
-      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/roxstar-client.png",
+      "LogoUrl": "https://raw.githubusercontent.com/rybkamc123-ui/ymods-cdn/main/logos/roxstar-client.png?v=2",
       "AccentColor": "#F4F4F5",
       "DefaultMcVersion": "1.21.4",
       "Description": "RoxStar (Rockstar) pod Minecraft Fabric 1.21.4 (automatycznie pobiera Fabric API).",
